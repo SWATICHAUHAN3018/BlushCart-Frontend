@@ -1,0 +1,177 @@
+.shop-filter {
+    width: 300px;
+    flex-shrink: 0;
+    padding: 22px;
+    background: white;
+    border: 1px solid var(--pink-soft);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+    height: fit-content;
+}
+
+.shop-filter-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--pink-soft);
+}
+
+.shop-filter-heading h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    color: var(--text-primary);
+}
+
+.shop-filter-heading h3 svg {
+    color: var(--pink-dark);
+    font-size: 16px;
+}
+
+.shop-filter-heading button {
+    border: none;
+    background: none;
+    color: var(--pink-dark);
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.filter-group {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--pink-soft);
+}
+
+.filter-group:last-child {
+    border-bottom: none;
+}
+
+.filter-group-heading {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    background: none;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.filter-group-heading svg {
+    font-size: 10px;
+    color: var(--pink-dark);
+}
+
+.filter-group-content {
+    padding-top: 20px;
+}
+
+.filter-group-content input[type="range"] {
+    width: 100%;
+    accent-color: var(--pink-dark);
+    cursor: pointer;
+}
+
+.filter-price-values {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.filter-size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    padding-top: 17px;
+}
+
+.filter-size-options button {
+    width: 38px;
+    height: 35px;
+    border: 1px solid var(--pink-soft);
+    border-radius: 8px;
+    background: var(--beige-light);
+    color: var(--text-primary);
+    cursor: pointer;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.filter-size-options button.selected {
+    background: var(--pink-dark);
+    color: white;
+    border-color: var(--pink-dark);
+}
+
+.filter-color-options {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding-top: 17px;
+}
+
+.filter-color-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    background: none;
+    color: var(--text-secondary);
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.filter-color-circle {
+    width: 19px;
+    height: 19px;
+    border: 1px solid var(--pink-soft);
+    border-radius: 50%;
+}
+
+.filter-color-item.selected {
+    color: var(--pink-dark);
+    font-weight: 600;
+}
+
+.filter-color-item.selected .filter-color-circle {
+    outline: 2px solid var(--pink-primary);
+    outline-offset: 3px;
+}
+
+.filter-brand-options {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding-top: 17px;
+}
+
+.filter-brand-options label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.filter-brand-options input {
+    accent-color: var(--pink-dark);
+}
+
+@media (max-width: 768px) {
+    .shop-filter {
+        width: 100%;
+    }
+}

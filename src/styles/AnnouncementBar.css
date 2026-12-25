@@ -1,0 +1,41 @@
+.announcement-bar {
+    width: 100%;
+    min-height: 38px;
+    background: linear-gradient(
+        90deg,
+        var(--pink-soft),
+        var(--purple-soft),
+        var(--pink-soft)
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 15px;
+}
+
+.announcement-bar p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-align: center;
+}
+
+.announcement-bar svg {
+    color: var(--pink-dark);
+    font-size: 14px;
+    animation: softPulse 2s infinite;
+}
+
+@media (max-width: 480px) {
+    .announcement-bar p {
+        font-size: 9px;
+        gap: 7px;
+        letter-spacing: 0.5px;
+    }
+}

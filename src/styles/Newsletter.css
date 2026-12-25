@@ -1,0 +1,238 @@
+
+.newsletter-section {
+    padding: 65px 6%;
+    background: var(--beige-light);
+}
+
+.newsletter-card {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        120deg,
+        var(--pink-light),
+        var(--purple-light),
+        var(--beige-light)
+    );
+    border-radius: 28px;
+    padding: 65px 20px 30px;
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+}
+
+/* Content */
+
+.newsletter-content {
+    max-width: 650px;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+}
+
+.newsletter-icon {
+    width: 55px;
+    height: 55px;
+    background: white;
+    color: var(--pink-dark);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin: 0 auto 20px;
+    box-shadow: var(--shadow-soft);
+}
+
+.newsletter-tag {
+    color: var(--pink-dark);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.newsletter-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    line-height: 1.3;
+    color: var(--text-primary);
+    margin: 15px 0;
+}
+
+.newsletter-content h2 span {
+    font-family: 'Dancing Script', cursive;
+    color: var(--pink-dark);
+    font-size: 48px;
+}
+
+.newsletter-content p {
+    max-width: 490px;
+    margin: 0 auto 28px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Email Form */
+
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+    max-width: 540px;
+    margin: auto;
+}
+
+.newsletter-input {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    border: 1px solid var(--pink-soft);
+    border-radius: var(--radius-button);
+    padding: 0 16px;
+    min-width: 0;
+}
+
+.newsletter-input svg {
+    color: var(--pink-primary);
+    flex-shrink: 0;
+}
+
+.newsletter-input input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 15px 0;
+    color: var(--text-primary);
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+}
+
+.newsletter-input input::placeholder {
+    color: var(--text-secondary);
+}
+
+.newsletter-form button {
+    border: none;
+    border-radius: var(--radius-button);
+    background: var(--pink-dark);
+    color: white;
+    padding: 0 23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.newsletter-form button:hover {
+    background: var(--text-primary);
+    transform: translateY(-3px);
+}
+
+/* Bottom Note */
+
+.newsletter-note {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    color: var(--text-secondary);
+    font-size: 11px;
+}
+
+.newsletter-note svg {
+    color: var(--pink-dark);
+}
+
+/* Decorations */
+
+.newsletter-decoration {
+    position: absolute;
+    color: var(--pink-primary);
+    pointer-events: none;
+}
+
+.newsletter-heart {
+    top: 50px;
+    left: 12%;
+    font-size: 60px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.newsletter-sparkle {
+    bottom: 60px;
+    right: 13%;
+    font-size: 45px;
+    animation: softPulse 2s ease-in-out infinite;
+}
+
+.newsletter-bottom-text {
+    margin-top: 45px;
+    color: var(--text-secondary);
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+
+    .newsletter-section {
+        padding: 40px 4%;
+    }
+
+    .newsletter-card {
+        padding: 45px 18px 25px;
+        border-radius: 20px;
+    }
+
+    .newsletter-content h2 {
+        font-size: 30px;
+    }
+
+    .newsletter-content h2 span {
+        font-size: 36px;
+    }
+
+    .newsletter-content p {
+        font-size: 12px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .newsletter-form button {
+        padding: 14px;
+    }
+
+    .newsletter-heart {
+        left: 5%;
+        top: 20px;
+        font-size: 35px;
+    }
+
+    .newsletter-sparkle {
+        right: 5%;
+        bottom: 30px;
+        font-size: 35px;
+    }
+
+    .newsletter-bottom-text {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+}

@@ -1,0 +1,206 @@
+
+.accessories-categories {
+    padding: 50px 6%;
+    background: var(--pink-light);
+}
+
+/* HEADING */
+
+.accessories-category-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.accessories-category-heading > span {
+    color: var(--pink-dark);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.accessories-category-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--text-primary);
+    font-size: clamp(32px, 4vw, 48px);
+    margin: 15px 0;
+}
+
+.accessories-category-heading h2 span {
+    color: var(--pink-dark);
+    font-style: italic;
+}
+
+.accessories-category-heading p {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+
+/* CATEGORY GRID */
+
+.accessories-category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px 22px;
+}
+
+
+/* CATEGORY CARD */
+
+.accessory-category-card {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.accessory-category-card:hover {
+    transform: translateY(-7px);
+}
+
+
+/* IMAGE */
+
+.accessory-category-image {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    background: var(--beige-soft);
+}
+
+.accessory-category-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.accessory-category-card:hover img {
+    transform: scale(1.08);
+}
+
+
+/* NUMBER */
+
+.accessory-category-number {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    background: var(--beige-light);
+    color: var(--text-primary);
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+}
+
+
+/* TAG */
+
+.accessory-category-tag {
+    position: absolute;
+    bottom: 13px;
+    left: 13px;
+    background: var(--beige-light);
+    color: var(--pink-dark);
+    padding: 8px 12px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    border-radius: 20px;
+}
+
+
+/* ARROW */
+
+.accessory-category-arrow {
+    position: absolute;
+    right: 13px;
+    bottom: 13px;
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    background: var(--beige-light);
+    color: var(--pink-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.accessory-category-card:hover .accessory-category-arrow {
+    background: var(--pink-dark);
+    color: white;
+    transform: rotate(45deg);
+}
+
+
+/* TEXT */
+
+.accessory-category-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 3px;
+}
+
+.accessory-category-info h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--text-primary);
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.accessory-category-info p {
+    color: var(--text-secondary);
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+}
+
+.accessory-category-heart {
+    color: var(--pink-dark);
+    font-size: 23px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1024px) {
+
+    .accessories-category-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .accessories-categories {
+        padding: 50px 5%;
+    }
+
+    .accessories-category-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 12px;
+    }
+
+    .accessory-category-image {
+        height: 200px;
+    }
+
+    .accessory-category-info h3 {
+        font-size: 15px;
+    }
+
+    .accessory-category-info p {
+        font-size: 9px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .accessory-category-image {
+        height: 160px;
+    }
+
+}

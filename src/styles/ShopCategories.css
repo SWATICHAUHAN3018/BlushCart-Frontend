@@ -1,0 +1,107 @@
+.shop-categories {
+    padding: 45px 6%;
+    padding-bottom: 0px;
+    background: var(--beige-light);
+}
+
+.shop-categories-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.shop-categories-heading span {
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--pink-dark);
+    font-weight: 600;
+}
+
+.shop-categories-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    color: var(--text-primary);
+    margin-top: 8px;
+}
+
+.shop-categories-heading p {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.shop-category-list {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 5px 2px 15px;
+    scrollbar-width: none;
+}
+
+.shop-category-list::-webkit-scrollbar {
+    display: none;
+}
+
+.shop-category-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    padding: 13px 20px;
+    border: 1px solid var(--pink-soft);
+    border-radius: 30px;
+    background: white;
+    color: var(--text-primary);
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.shop-category-btn svg {
+    font-size: 10px;
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+.shop-category-btn:hover {
+    background: var(--pink-light);
+    border-color: var(--pink-primary);
+    transform: translateY(-2px);
+}
+
+.shop-category-btn:hover svg {
+    opacity: 1;
+}
+
+.shop-category-btn.active {
+    background: var(--pink-dark);
+    border-color: var(--pink-dark);
+    color: white;
+    box-shadow: var(--shadow-soft);
+}
+
+.shop-category-btn.active svg {
+    opacity: 1;
+}
+
+@media (max-width: 768px) {
+
+    .shop-categories {
+        padding: 30px 5%;
+    }
+
+    .shop-categories-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .shop-categories-heading h2 {
+        font-size: 27px;
+    }
+
+}

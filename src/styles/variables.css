@@ -1,0 +1,37 @@
+
+:root {
+    /* Pink palette */
+    --pink-light: #FFF0F5;
+    --pink-soft: #F8D5E2;
+    --pink-primary: #EFA5C0;
+    --pink-dark: #D77FA5;
+
+    /* Purple palette */
+    --purple-light: #F2ECFA;
+    --purple-soft: #DCCDF2;
+    --purple-primary: #C6B0E6;
+
+    /* Beige palette */
+    --beige-light: #FFF9F5;
+    --beige-soft: #F8EFE5;
+    --beige-dark: #EADACB;
+
+    /* Text colors */
+    --text-primary: #704D5B;
+    --text-secondary: #997987;
+
+    /* Fonts */
+    --font-heading: "Playfair Display", serif;
+    --font-body: "Poppins", sans-serif;
+    --font-script: "Dancing Script", cursive;
+
+    /* Shadows */
+    --shadow-soft: 0 5px 20px rgba(215, 127, 165, 0.12);
+
+    /* Border radius */
+    --radius-card: 18px;
+    --radius-button: 30px;
+
+    /* Layout */
+    --container-width: 1250px;
+}

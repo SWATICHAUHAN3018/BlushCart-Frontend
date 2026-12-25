@@ -1,0 +1,120 @@
+.heels-categories-section {
+    padding: 50px 6%;
+}
+
+.heels-section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heels-section-heading > span,
+.branded-heels-heading span {
+    color: var(--pink-dark);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.heels-section-heading h2,
+.branded-heels-heading h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--text-primary);
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.heels-section-heading h2 i,
+.branded-heels-heading h2 i {
+    color: var(--pink-dark);
+}
+
+.heels-section-heading p {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+.heels-category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.heels-category-card {
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    cursor: pointer;
+    background: var(--beige-soft);
+}
+
+.heels-category-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 40%,
+        rgba(45, 30, 35, 0.65)
+    );
+}
+
+.heels-category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.heels-category-card:hover img {
+    transform: scale(1.09);
+}
+
+.heels-category-content {
+    position: absolute;
+    z-index: 2;
+    bottom: 25px;
+    left: 25px;
+    color: white;
+}
+
+.heels-category-content h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin: 0 0 10px;
+}
+
+.heels-category-content span {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+@media(max-width: 768px) {
+    .heels-category-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .heels-category-card {
+        height: 260px;
+    }
+}
+
+@media(max-width: 480px) {
+    .heels-categories-section {
+        padding: 50px 5%;
+    }
+
+    .heels-category-card {
+        height: 220px;
+    }
+
+    .heels-category-content {
+        left: 15px;
+        bottom: 15px;
+    }
+
+    .heels-category-content h3 {
+        font-size: 20px;
+    }
+}

@@ -1,0 +1,40 @@
+.trending-page {
+    background: var(--beige-light);
+    min-height: 100vh;
+    padding-bottom: 60px;
+}
+
+.trending-banner {
+    text-align: center;
+    padding: 65px 20px;
+    background: var(--pink-light);
+}
+
+.trending-banner > span {
+    color: var(--pink-dark);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.trending-banner h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 48px;
+    color: var(--text-primary);
+    margin: 15px 0;
+}
+
+.trending-banner h1 span {
+    color: var(--pink-dark);
+}
+
+.trending-banner p {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .trending-banner h1 {
+        font-size: 34px;
+    }
+}

@@ -1,0 +1,35 @@
+
+.shop-main-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 15px 6%;
+    width: 100%;
+}
+
+/* Filter Left Side */
+
+.shop-main-layout > *:first-child {
+    flex: 0 0 250px;
+    min-width: 0;
+}
+
+/* Products Right Side */
+
+.shop-main-layout > *:last-child {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 768px) {
+
+    .shop-main-layout {
+        flex-direction: column;
+    }
+
+    .shop-main-layout > * {
+        width: 100%;
+        flex: 1 1 auto;
+    }
+
+}

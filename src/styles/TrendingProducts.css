@@ -1,0 +1,154 @@
+
+/* =================================
+   TRENDING PAGINATION
+================================= */
+
+.trending-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin-top: 65px;
+    padding: 25px 0;
+}
+
+/* Previous & Next Buttons */
+
+.pagination-arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 12px 22px;
+
+    border: 1px solid var(--pink-soft);
+    border-radius: 30px;
+
+    background: var(--pink-light);
+    color: var(--pink-dark);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pagination-arrow:hover:not(:disabled) {
+    background: var(--pink-dark);
+    color: white;
+    border-color: var(--pink-dark);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-soft);
+}
+
+.pagination-arrow:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+/* Page Numbers */
+
+.pagination-pages {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.pagination-pages button {
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid transparent;
+    border-radius: 50%;
+
+    background: transparent;
+    color: var(--text-secondary);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.pagination-pages button:hover {
+    background: var(--purple-light);
+    color: var(--text-primary);
+}
+
+.pagination-pages button.active {
+    background: var(--pink-dark);
+    color: white;
+    border-color: var(--pink-dark);
+
+    box-shadow: 0 4px 12px rgba(215, 127, 165, 0.25);
+    transform: scale(1.08);
+}
+
+/* Product Count */
+
+.pagination-info {
+    text-align: center;
+    margin-top: 5px;
+
+    color: var(--text-secondary);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.4px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+    .trending-pagination {
+        gap: 12px;
+        margin-top: 40px;
+    }
+
+    .pagination-pages {
+        gap: 4px;
+    }
+
+    .pagination-pages button {
+        width: 34px;
+        height: 34px;
+        font-size: 11px;
+    }
+
+    .pagination-arrow {
+        padding: 10px 12px;
+        font-size: 10px;
+        gap: 5px;
+    }
+
+}
+/* Trending in shop page */
+.trending-pagination-wrapper {
+    grid-column: 1 / -1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 35px 0;
+}
+
+.trending-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.pagination-info {
+    text-align: center;
+    width: 100%;
+    margin: 0;
+}

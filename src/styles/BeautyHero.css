@@ -1,0 +1,112 @@
+
+.beauty-hero {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    background: var(--beige-light);
+}
+
+.beauty-hero-image {
+    position: absolute;
+    inset: 0;
+}
+
+.beauty-hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.beauty-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 240, 245, 0.95),
+        rgba(255, 240, 245, 0.65),
+        transparent
+    );
+}
+
+.beauty-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 550px;
+    margin-left: 8%;
+}
+
+.beauty-hero-tag {
+    color: var(--pink-dark);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.beauty-hero-content h1 {
+    font-family: "Playfair Display", serif;
+    color: var(--text-primary);
+    font-size: 52px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.beauty-hero-content h1 span {
+    display: block;
+    color: var(--pink-dark);
+    font-style: italic;
+}
+
+.beauty-hero-content p {
+    font-family: "Poppins", sans-serif;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 420px;
+}
+
+.beauty-hero-btn {
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: var(--pink-dark);
+    color: white;
+    border: none;
+    border-radius: var(--radius-button);
+    cursor: pointer;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.beauty-hero-note {
+    margin-top: 22px;
+    color: var(--pink-dark);
+    font-family: "Dancing Script", cursive;
+}
+
+.beauty-hero-flower {
+    position: absolute;
+    right: 8%;
+    bottom: 25px;
+    color: var(--pink-primary);
+    font-size: 75px;
+    animation: float 3s ease-in-out infinite;
+}
+
+@media (max-width: 768px) {
+
+    .beauty-hero {
+        height: 420px;
+    }
+
+    .beauty-hero-content {
+        margin: 0 7%;
+    }
+
+    .beauty-hero-content h1 {
+        font-size: 38px;
+    }
+
+}

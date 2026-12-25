@@ -1,0 +1,196 @@
+
+.shop-container {
+    padding: 65px 6% 0;
+    padding-top: 0px;
+    box-sizing: border-box;
+}
+
+/* ================================
+   SHOP SORT SECTION
+================================ */
+
+.shop-sort {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    padding: 18px 22px;
+    margin: 0 0 30px;
+    box-sizing: border-box;
+
+    background: var(--beige-light);
+    border: 1px solid var(--pink-soft);
+    border-radius: var(--radius-card);
+}
+
+/* ================================
+   LEFT INFORMATION
+================================ */
+
+.shop-sort-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.shop-sort-info h3 {
+    margin: 0 0 5px;
+
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-weight: 600;
+
+    color: var(--text-primary);
+}
+
+.shop-sort-info p {
+    margin: 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+
+    color: var(--text-secondary);
+}
+
+/* ================================
+   RIGHT SORT CONTROL
+================================ */
+
+.shop-sort-control {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+
+    flex-shrink: 0;
+}
+
+.shop-sort-control label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+
+    color: var(--text-primary);
+    white-space: nowrap;
+}
+
+.shop-sort-control label svg {
+    color: var(--pink-dark);
+}
+
+/* ================================
+   SORT DROPDOWN
+================================ */
+
+.shop-sort-select-wrapper {
+    position: relative;
+    width: 175px;
+}
+
+.shop-sort-select-wrapper select {
+    width: 100%;
+
+    padding: 11px 34px 11px 13px;
+
+    appearance: none;
+    -webkit-appearance: none;
+
+    border: 1px solid var(--pink-soft);
+    border-radius: 10px;
+
+    outline: none;
+
+    background: white;
+    color: var(--text-primary);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.shop-sort-select-wrapper select:hover {
+    border-color: var(--pink-primary);
+}
+
+.shop-sort-select-wrapper select:focus {
+    border-color: var(--pink-primary);
+    box-shadow: var(--shadow-soft);
+}
+
+.shop-sort-arrow {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    font-size: 10px;
+    color: var(--pink-dark);
+
+    pointer-events: none;
+}
+
+/* ================================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+
+    .shop-sort {
+        padding: 16px 18px;
+        gap: 15px;
+    }
+
+    .shop-sort-info h3 {
+        font-size: 18px;
+    }
+
+    .shop-sort-control {
+        gap: 8px;
+    }
+
+    .shop-sort-select-wrapper {
+        width: 155px;
+    }
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 480px) {
+
+    .shop-sort {
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 16px;
+        gap: 15px;
+    }
+
+    .shop-sort-info h3 {
+        font-size: 18px;
+    }
+
+    .shop-sort-control {
+        width: 100%;
+
+        justify-content: space-between;
+        flex-shrink: 1;
+    }
+
+    .shop-sort-select-wrapper {
+        width: 100%;
+        flex: 1;
+    }
+
+    .shop-sort-control label {
+        font-size: 11px;
+    }
+}

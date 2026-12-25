@@ -1,0 +1,24 @@
+
+/* New Arrivals Section */
+
+.new-arrivals-section {
+    background: var(--beige-light);
+}
+
+/* New Arrival Product Tag */
+
+.new-arrivals-section .new-tag {
+    background: var(--purple-primary);
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    padding: 8px 13px;
+    border-radius: 20px;
+}
+
+/* New Arrivals Heading */
+
+.new-arrivals-section .featured-heading h2 span {
+    color: var(--pink-dark);
+}

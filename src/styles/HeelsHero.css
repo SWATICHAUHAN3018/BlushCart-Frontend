@@ -1,0 +1,114 @@
+
+.heels-muse {
+    position: relative;
+    width: 100%;
+    height: 530px;
+    overflow: hidden;
+    background: var(--pink-soft);
+}
+
+.heels-muse-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 55%;
+    display: block;
+}
+
+.heels-muse-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 9%;
+    background: linear-gradient(
+        90deg,
+        rgba(45, 30, 35, 0.55),
+        rgba(45, 30, 35, 0.08)
+    );
+}
+
+.heels-muse-label {
+    color: white;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.heels-muse-overlay h1 {
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(55px, 7vw, 90px);
+    font-weight: 500;
+    line-height: 1.05;
+    margin: 0;
+}
+
+.heels-muse-overlay h1 i {
+    color: var(--pink-soft);
+    font-family: "Dancing Script", cursive;
+    font-size: 1.2em;
+}
+
+.heels-muse-overlay p {
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    margin: 22px 0 28px;
+}
+
+.heels-muse-overlay button {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 15px 23px;
+    background: var(--pink-light);
+    color: var(--text-primary);
+    border: none;
+    border-radius: var(--radius-button);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.heels-muse-overlay button:hover {
+    background: var(--pink-primary);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.heels-muse-caption {
+    position: absolute;
+    bottom: 25px;
+    right: 7%;
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+@media(max-width: 600px) {
+    .heels-muse {
+        height: 450px;
+    }
+
+    .heels-muse-image {
+        object-position: 60% center;
+    }
+
+    .heels-muse-overlay {
+        padding: 35px 7%;
+    }
+
+    .heels-muse-overlay h1 {
+        font-size: 55px;
+    }
+
+    .heels-muse-overlay p {
+        max-width: 240px;
+        line-height: 1.8;
+    }
+}

@@ -1,0 +1,125 @@
+
+.customer-reviews {
+    padding: 65px 6%;
+    padding-bottom: 0px;
+    background: var(--beige-light);
+}
+
+.review-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.review-heading > span {
+    color: var(--pink-dark);
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.review-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: var(--text-primary);
+    margin: 12px 0;
+}
+
+.review-heading h2 span {
+    font-family: 'Dancing Script', cursive;
+    font-size: 40px;
+    color: var(--pink-dark);
+}
+
+.review-heading p {
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.review-card {
+    background: white;
+    padding: 28px 22px;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-7px);
+}
+
+.review-quote {
+    color: var(--pink-soft);
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.review-stars {
+    display: flex;
+    gap: 5px;
+    color: var(--pink-primary);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.review-comment {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 90px;
+}
+
+.review-customer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.review-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--pink-soft);
+    color: var(--pink-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.review-customer h4 {
+    font-size: 14px;
+    color: var(--text-primary);
+}
+
+.review-customer span {
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+.review-loading {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+    .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .review-heading h2 {
+        font-size: 28px;
+    }
+}
