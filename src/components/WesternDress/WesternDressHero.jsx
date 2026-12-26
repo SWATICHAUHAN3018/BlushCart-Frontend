@@ -1,4 +1,3 @@
-
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import "../../styles/BeautyHero.css";
@@ -14,7 +13,7 @@ const WesternDressHero = () => {
             <div className="beauty-hero-image">
 
                 <img
-                    src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1600"
+                    src="/src/assets/image7.webp"
                     alt="BlushCart Western Dress Collection"
                 />
 

@@ -6,6 +6,7 @@ import { BASE_URL } from "../utils/baseURL";
 import "../styles/FeaturedProducts.css";
 import "../styles/NewArrivals.css";
 import { useNavigate } from "react-router-dom";
+
 const NewArrivals = () => {
    const navigate = useNavigate();
 

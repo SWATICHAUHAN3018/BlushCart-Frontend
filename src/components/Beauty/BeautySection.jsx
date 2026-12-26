@@ -18,14 +18,13 @@ const beautyCategories = [
         description: "Express your pretty side",
         image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800",
         path: "/shop?mainCategory=beauty&category=makeup"
-
     },
     {
         id: 3,
         name: "Haircare",
         description: "Love your lovely locks",
         image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800",
-        path: "/shop?mainCategory=beauty&category=hair-care"
+        path: "/shop?mainCategory=beauty&category=haircare"
     },
     {
         id: 4,

@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Link } from "react-router-dom";
 import { FaArrowRight } from "react-icons/fa";
@@ -13,7 +12,7 @@ const indianWearCategories = [
         id: 1,
         name: "Punjabi Suits",
         description: "Pretty Patiala suits & Punjabi traditions",
-        image: "https://cdn.sareeka.com/image/cache/data/lustrous-blue-embroidery-work-punjabi-suit-1000x1375.jpg",
+        image: "https://i.pinimg.com/736x/57/fd/1e/57fd1ef9627d6d5ce09adf5502dfa26d.jpg",
         path: "/shop?mainCategory=indian-wear&category=punjabi-suits"
     },
 

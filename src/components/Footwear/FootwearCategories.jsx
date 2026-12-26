@@ -11,7 +11,7 @@ const categories = [
     {
         name: "Flats",
         slug: "flats",
-        image: "https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?w=800"
+        image: "https://m.media-amazon.com/images/I/71ZvHMB4bEL._AC_UY1000_.jpg"
     },
     {
         name: "Sandals",
@@ -21,12 +21,12 @@ const categories = [
     {
         name: "Ballerinas",
         slug: "ballerinas",
-        image: "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?w=800"
+        image: "https://i.pinimg.com/736x/a1/be/c5/a1bec5f0e93b765815d2218442f7bf33.jpg"
     },
     {
         name: "Boots",
         slug: "boots",
-        image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800"
+        image: "https://i.pinimg.com/1200x/2d/28/5d/2d285d904c3965510a53cc6f1699a5f0.jpg"
     },
     {
         name: "Slides & Slippers",
@@ -36,7 +36,7 @@ const categories = [
     {
         name: "Mules & Loafers",
         slug: "mules-loafers",
-        image: "https://images.unsplash.com/photo-1560343090-f0409e92791a?w=800"
+        image: "https://i.pinimg.com/1200x/c4/97/7f/c4977f23f47932b86b02c10dd5f73123.jpg"
     }
 ];
 
